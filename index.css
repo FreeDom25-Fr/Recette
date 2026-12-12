@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    font-family: 'arial', sans-serif;
+}
+body{
+    background: #F3F7F4;
+}
+
+/*en-tête*/
+header{
+    background-color: #2F6B4F;
+    padding: 20px;
+    color: white;
+}
+header h3{
+    font-size: 10px;
+    text-transform: uppercase;
+}
+header h1{
+    margin: 10px;
+    font-size: 40px;
+}
+header button{
+    border-radius: 30px;
+    border: black;
+    padding: 10px;
+    color: #2F6B4F;
+    font-weight: bold;
+}
+
+/*coprs*/
+
+main{
+    padding: 20px;
+}
+.ingredient{
+    border:solid grey;
+    border-radius: 20px;
+    padding: 10px;
+    border-width: 2px;
+    background-color: white;
+}
+.ingredient li{
+    padding: 5px;
+}
+.preparation .astuce{
+    color: #9B2F1C;
+    margin-top: 20px;
+    padding: 10px;
+    border: solid #9B2F1C;
+    border-radius: 10px;
+    border-style: dashed;
+
+}
+.preparation li{
+    padding: 5px;
+}
+section{
+    display: flex;
+    gap: 50px;
+}
